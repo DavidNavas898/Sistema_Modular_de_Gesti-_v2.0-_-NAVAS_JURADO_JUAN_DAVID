@@ -1,0 +1,22 @@
+{
+    "msi katana": {
+        "precio": 1500000.0,
+        "stock": 25,
+        "categoria": "Laptops"
+    },
+    "nvidia 4070 ti": {
+        "precio": 3450000.0,
+        "stock": 10,
+        "categoria": "Componentes"
+    },
+    "iphone 15": {
+        "precio": 2000000.0,
+        "stock": 5,
+        "categoria": "Smartphones"
+    },
+    "usb 10gb": {
+        "precio": 5000.0,
+        "stock": 10,
+        "categoria": "Accesorios"
+    }
+}
